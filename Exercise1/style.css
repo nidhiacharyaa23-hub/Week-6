@@ -1,0 +1,35 @@
+body {
+    font-family: Arial;
+    padding: 20px;
+}
+
+/* Each section spacing */
+.section {
+    margin-bottom: 60px;
+    overflow: auto;
+}
+
+/* Image 1 - border */
+.img1 {
+    border: 5px solid black;
+    width: 300px;
+}
+
+/* Image 2 - resize */
+.img2 {
+    width: 100px;
+    height: 100px;
+}
+
+/* Image 3 - align right */
+.img3 {
+    float: right;
+    width: 300px;
+    margin-left: 20px;
+}
+
+/* Image 4 - spacing 50px */
+.img4 {
+    margin: 50px;
+    width: 250px;
+}

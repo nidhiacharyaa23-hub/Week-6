@@ -1,0 +1,27 @@
+h1 {
+    font-style: italic;
+    text-align: center;
+}
+
+hr {
+    width: 900px;
+    border-color: cornflowerblue;
+}
+
+table, th, td {
+    border: 0.3px solid rgb(33, 33, 33);
+    border-collapse: collapse;
+    padding: 6px;
+    text-align: center;
+}
+
+thead {
+    background-color: rgb(45, 132, 195);
+    color: white;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} 
